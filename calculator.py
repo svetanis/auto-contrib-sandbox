@@ -14,5 +14,5 @@ class Calculator:
         return a + b
 
     def divide(self, a, b):
-        # BUG: Missing zero-division guard — should raise ValueError when b == 0
+        # BUG: Missing zero-division guard - should raise ValueError when b == 0
         return a / b
